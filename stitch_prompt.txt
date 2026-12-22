@@ -1,0 +1,470 @@
+CREATE A PREMIUM PERSONAL PORTFOLIO WEBSITE
+
+Act as a world-class UI/UX designer and creative website designer.
+
+Create a beautiful, modern, premium, visually attractive, and fully responsive personal portfolio website.
+
+The website should professionally showcase a student's identity, technical skills, education, projects, certifications, and achievements to recruiters, companies, and internship providers.
+
+The design must look like a premium professional portfolio inspired by Awwwards, Behance, and Dribbble — not a basic student template.
+
+1. PERSONAL INFORMATION (MANDATORY)
+
+Full Name: [Enter Full Name]
+
+Professional Title: [Example: Aspiring Web Developer / AI Engineer / Data Scientist]
+
+About Me: [Write 2–4 sentences about yourself, your interests, skills, and career goals.]
+
+Profile Photo: [Upload Professional Photo]
+
+2. TECHNICAL SKILLS (MANDATORY)
+
+Technical Skills:
+[Example: HTML, CSS, JavaScript, Python, Java, SQL]
+
+Tools & Technologies (Optional):
+[Example: VS Code, GitHub, Figma, Google Stitch, Antigravity]
+
+Display skills using attractive visual elements and appropriate technology icons.
+
+Do not invent additional skills.
+
+3. EDUCATION (OPTIONAL)
+
+Degree / Course: [Enter Degree]
+
+College Name: [Enter College Name]
+
+Department: [Enter Department]
+
+Academic Year: [Enter Academic Year]
+
+4. PROJECTS (OPTIONAL)
+
+Project 1:
+
+Project Name: [Enter Project Name]
+
+Description: [Write Short Description]
+
+Technologies Used: [Enter Technologies]
+
+Project Screenshot: [Upload Project Image - Optional]
+
+GitHub Link: [Enter URL - Optional]
+
+Live Demo Link: [Enter URL - Optional]
+
+Project 2:
+
+Project Name: [Enter Project Name]
+
+Description: [Write Short Description]
+
+Technologies Used: [Enter Technologies]
+
+Project Screenshot: [Upload Project Image - Optional]
+
+GitHub Link: [Enter URL - Optional]
+
+Live Demo Link: [Enter URL - Optional]
+
+Add more projects only when information is provided.
+
+5. CERTIFICATIONS & ACHIEVEMENTS (OPTIONAL)
+
+Certifications: [Enter Certificate Names]
+
+Achievements: [Enter Achievements]
+
+Certificate Images: [Upload Images - Optional]
+
+6. CONTACT INFORMATION (OPTIONAL)
+
+Professional Email: [Enter Email]
+
+LinkedIn Profile: [Enter LinkedIn URL]
+
+GitHub Profile: [Enter GitHub URL]
+
+Resume PDF: [Upload Resume - Optional]
+
+Location: [Enter City - Optional]
+
+---
+
+7. FIXED COLOUR THEME
+
+Use this exact Purple + White colour palette throughout the website.
+
+- Deep Purple: #24113F
+- Royal Purple: #7546C8
+- Lavender: #B99AEF
+- Soft White: #F8F6FC
+- Dark Charcoal: #252130
+- Pure White: #FFFFFF
+
+Design rules:
+
+- Deep purple for important headings and navigation.
+- Royal purple for buttons and highlights.
+- Lavender for decorative accents.
+- White and soft white for clean backgrounds.
+- Beautiful purple gradients in the hero section.
+- Maintain excellent contrast and readability.
+- Do not introduce unrelated colours.
+
+---
+
+8. PREMIUM VISUAL DESIGN
+
+Create a visually stunning and memorable portfolio.
+
+Use:
+
+- Bold oversized typography.
+- Premium purple gradient backgrounds.
+- Modern editorial-style layouts.
+- Creative asymmetrical compositions.
+- Beautiful bento-grid layouts.
+- Elegant glassmorphism where appropriate.
+- Layered backgrounds.
+- Subtle purple lighting effects.
+- Beautiful profile photo framing.
+- Soft shadows and visual depth.
+- Generous whitespace.
+- Attractive rounded elements.
+- Professional typography combinations.
+
+Do not make every section look like identical white cards.
+
+Avoid generic templates, boring layouts, overcrowded sections, and excessive decorative effects.
+
+---
+
+9. WEBSITE STRUCTURE
+
+Create ONE complete single-page portfolio website.
+
+A. Navigation Bar
+
+Include:
+
+- Student's name or simple text logo.
+- Home
+- About
+- Skills
+- Projects
+- Education (if provided)
+- Contact
+
+Requirements:
+
+- Sticky navigation.
+- Smooth scrolling.
+- Attractive hover effects.
+- Active navigation indicator.
+- Mobile hamburger menu.
+- Resume button only if a resume is provided.
+
+Hide navigation links for missing sections.
+
+B. Hero Section
+
+Create a visually impressive first screen.
+
+Include:
+
+- Actual uploaded profile photo.
+- Full name in large, bold typography.
+- Professional title.
+- Short introduction.
+- "View My Projects" button.
+- "Contact Me" button.
+- Social media icons if links are provided.
+
+Design direction:
+
+- Deep purple background.
+- Royal purple gradient lighting.
+- Lavender highlights.
+- Beautifully framed profile photo.
+- Bold typography.
+- Elegant decorative shapes.
+- Premium visual composition.
+- Subtle entrance animations.
+
+Make this section memorable and professionally impressive.
+
+C. About Me Section
+
+Create an editorial-style About section.
+
+Include:
+
+- Attractive heading.
+- Personal introduction.
+- Beautiful text and image arrangement.
+- Education or location details only when provided.
+
+Keep the content short and readable.
+
+D. Technical Skills Section
+
+Display skills using:
+
+- Attractive skill tiles.
+- Technology icons.
+- Creative bento-grid layouts.
+- Purple accent details.
+- Clean skill categories where appropriate.
+- Subtle hover interactions.
+
+Do not invent skills or fake proficiency percentages.
+
+E. Education Section
+
+Display:
+
+- Degree.
+- College.
+- Department.
+- Academic year.
+
+Use an elegant timeline or premium education cards.
+
+Show only when information is provided.
+
+F. Projects Section
+
+Make this one of the strongest visual sections.
+
+Each project should display:
+
+- Project name.
+- Description.
+- Technologies used.
+- Project screenshot.
+- GitHub link, if provided.
+- Live Demo link, if provided.
+
+Design direction:
+
+- Large project thumbnails.
+- Attractive image compositions.
+- Premium project cards.
+- Different card sizes where appropriate.
+- Strong typography.
+- Elegant technology tags.
+- Image zoom on hover.
+- Attractive buttons.
+
+Make project screenshots visually prominent.
+
+Hide the section if no projects are provided.
+
+G. Certifications & Achievements
+
+Display certificate names, organizations, years, and uploaded images when provided.
+
+Use an attractive certificate gallery or achievement cards.
+
+Hide this section if no information is available.
+
+H. Contact Section
+
+Display available:
+
+- Email.
+- LinkedIn.
+- GitHub.
+- Location.
+- Resume download button.
+
+Create an attractive contact form UI with:
+
+- Name.
+- Email.
+- Subject.
+- Message.
+- Send Message button.
+
+This is a visual form design only. Do not claim that messages are actually delivered.
+
+I. Footer
+
+Include:
+
+- Student's name.
+- Available social links.
+- Simple copyright notice.
+
+Keep the footer elegant and minimal.
+
+---
+
+10. SECTION TRANSITIONS AND VISUAL RHYTHM
+
+Make every section visually interesting.
+
+Use:
+
+- Alternating deep-purple and soft-white backgrounds.
+- Subtle gradient transitions.
+- Elegant decorative lines.
+- Creative section headings.
+- Beautiful spacing.
+- Consistent visual identity.
+
+Avoid repetitive layouts.
+
+The overall website should feel like a premium personal brand.
+
+---
+
+11. ANIMATIONS AND INTERACTIONS
+
+Include tasteful and lightweight interactions:
+
+- Smooth scrolling.
+- Sticky navigation.
+- Animated navigation indicators.
+- Subtle button hover effects.
+- Project image zoom on hover.
+- Gentle fade-in animations.
+- Smooth transitions.
+- Mobile navigation interactions.
+
+Respect reduced-motion preferences.
+
+Avoid distracting or excessive animations.
+
+---
+
+12. OPTIONAL INFORMATION HANDLING
+
+Only these five details are mandatory:
+
+1. Full Name.
+2. Professional Title.
+3. About Me.
+4. Profile Photo.
+5. Technical Skills.
+
+Everything else is optional.
+
+If optional information is provided:
+
+- Display it beautifully in the appropriate section.
+- Use actual uploaded images.
+- Maintain the visual balance of the website.
+
+If optional information is missing:
+
+- Hide the corresponding section completely.
+- Do not show empty cards.
+- Do not show placeholder text.
+- Do not display empty buttons.
+- Do not display broken links.
+- Do not leave unnecessary blank spaces.
+- Adjust the layout naturally.
+
+Never invent personal information, projects, achievements, qualifications, certifications, work experience, testimonials, or statistics.
+
+The portfolio must look beautiful even with only the five mandatory details.
+
+---
+
+13. RESPONSIVE DESIGN
+
+Design for:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Android mobile phones.
+- iPhones.
+
+Requirements:
+
+- Responsive navigation.
+- Proper image sizing.
+- Readable typography.
+- Flexible project layouts.
+- Consistent spacing.
+- Proper alignment.
+- No horizontal scrolling.
+- Touch-friendly buttons.
+- Beautiful mobile hero layout.
+- Properly stacked project cards.
+
+Do not simply shrink the desktop design. Create a carefully designed mobile experience.
+
+---
+
+14. DESIGN AND DEVELOPMENT HANDOFF
+
+The design will later be exported from Google Stitch as a ZIP file and developed separately using Antigravity.
+
+Keep the design practical for implementation using:
+
+- HTML5.
+- CSS3.
+- Vanilla JavaScript.
+
+Do not use React, Angular, Vue, Bootstrap, or other frontend frameworks.
+
+Use clear, consistent website sections and reusable visual components.
+
+IMPORTANT:
+
+This task is ONLY for UI/UX design.
+
+Do not create or implement:
+
+- Admin Dashboard.
+- Admin Login or Signup.
+- Database.
+- Backend.
+- Authentication.
+- Database integration.
+- Admin management features.
+
+Actual development, database integration, and hosting will be handled separately after exporting the design.
+
+---
+
+15. FINAL QUALITY REQUIREMENTS
+
+Before completing the design, ensure:
+
+- The hero section creates a strong first impression.
+- The profile photo looks professional.
+- Typography is premium and readable.
+- Projects are showcased beautifully.
+- Skills are presented creatively.
+- Purple + White theme is consistent.
+- Optional sections are handled correctly.
+- No empty sections are visible.
+- No fake information is included.
+- Mobile layout looks excellent.
+- Navigation is visually consistent.
+- Every section feels professionally designed.
+
+FINAL INSTRUCTION
+
+Generate ONE complete, premium, creative, modern, and fully responsive single-page personal portfolio website.
+
+Make it visually striking, professional, unique, recruiter-friendly, and suitable for showcasing a student's professional identity.
+
+Use the actual information and uploaded images.
+
+Maintain the exact Purple + White colour theme.
+
+Prioritize beautiful design, readability, responsiveness, and excellent user experience.
+
+ONLY CREATE THE PUBLIC PERSONAL PORTFOLIO WEBSITE.
+
+Now generate the complete portfolio design.
+
